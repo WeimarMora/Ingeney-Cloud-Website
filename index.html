@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="INGENEY desarrolla SOPHIA, una plataforma para la gestión de la propiedad horizontal y la atención a residentes por WhatsApp.">
+  <meta name="theme-color" content="#10111c">
+  <title>INGENEY — Tecnología para la propiedad horizontal</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #f6f5ff;
+      background: #10111c;
+      --muted: #c5c4d7;
+      --edge: #39384d;
+      --accent: #eee8ff;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: inherit; }
+    a:focus-visible { outline: 2px solid #c7f7ee; outline-offset: 6px; }
+    .shell { width: min(100% - 3rem, 70rem); margin-inline: auto; }
+    .masthead { background: radial-gradient(ellipse at 77% 40%, #282446, transparent 64%); }
+    header, footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    header { min-height: 5rem; border-bottom: 1px solid var(--edge); }
+    .wordmark { color: #f6f5ff; font-size: .95rem; font-weight: 750; letter-spacing: .24em; text-decoration: none; }
+    .contact { color: var(--muted); text-underline-offset: .28em; }
+    .contact:hover { color: white; }
+
+    .hero { position: relative; isolation: isolate; display: grid; align-items: center; min-height: 32rem; padding-block: 4.5rem; }
+    .hero-copy { max-width: 46rem; }
+    h1, h2, p { margin: 0; }
+    h1 { max-width: 12ch; font-size: clamp(3rem, 7vw, 6.3rem); font-weight: 550; line-height: .99; letter-spacing: -.065em; }
+    h1 span { color: #d8ccff; }
+    .hero p, .product p { color: var(--muted); font-size: clamp(1.02rem, 1.7vw, 1.2rem); line-height: 1.65; }
+    .hero p { max-width: 33rem; margin-block: 1.55rem 2rem; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .65rem 1.15rem; border: 1px solid transparent; border-radius: .55rem; color: #181323; background: var(--accent); font-weight: 700; text-decoration: none; }
+    .button:hover { background: #fff; }
+
+    .motif { position: absolute; z-index: -1; inset: 15% 2% auto auto; width: clamp(14rem, 33vw, 27rem); aspect-ratio: 1; transform: rotate(-16deg); opacity: .95; pointer-events: none; }
+    .motif i { position: absolute; inset: 13% 7%; border: 1px solid transparent; border-radius: 37%; background: linear-gradient(#242038, #211d32) padding-box, linear-gradient(125deg, #9ff6e4, #9f8fe4 52%, #f3ade2) border-box; box-shadow: 0 0 3rem #a588e426; transform: translateY(var(--rise)) rotate(var(--angle)); }
+    .motif i:nth-child(1) { --rise: 17%; --angle: 10deg; }
+    .motif i:nth-child(2) { --rise: 0%; --angle: 1deg; }
+    .motif i:nth-child(3) { --rise: -17%; --angle: -8deg; }
+
+    .product { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: 2rem; padding: clamp(1.5rem, 4vw, 3rem); border: 1px solid var(--edge); border-radius: 1rem; background: #181927; }
+    h2 { margin-bottom: .55rem; font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1; font-weight: 650; letter-spacing: -.05em; }
+    .product .title { font-size: .95rem; }
+    .product .details { max-width: 38rem; align-self: center; }
+    footer { min-height: 6rem; color: var(--muted); font-size: .88rem; }
+
+    @media (max-width: 49rem) {
+      .hero { min-height: 30rem; }
+      .motif { opacity: .32; inset-inline-end: 0; }
+    }
+
+    @media (max-width: 36rem) {
+      .shell { width: calc(100% - 2rem); }
+      .hero { min-height: auto; padding-block: 4rem 3rem; }
+      .motif { width: min(52vw, 14rem); inset-block-start: 10%; }
+      .product { grid-template-columns: 1fr; gap: 1rem; }
+      footer { padding-block: 1.25rem; min-height: 4.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="masthead">
+    <header class="shell">
+      <a class="wordmark" href="./" aria-label="INGENEY, inicio">INGENEY</a>
+      <a class="contact" href="https://github.com/WeimarMora">Contacto en GitHub</a>
+    </header>
+    <main class="shell">
+      <section class="hero" aria-labelledby="headline">
+        <div class="motif" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="hero-copy">
+          <h1 id="headline">Tecnología para la <span>propiedad horizontal.</span></h1>
+          <p>En INGENEY desarrollamos software para la operación de copropiedades y la atención a sus residentes.</p>
+          <a class="button" href="#sophia">Conoce SOPHIA</a>
+        </div>
+      </section>
+      <section class="product" id="sophia" aria-labelledby="product-title">
+        <div>
+          <h2 id="product-title">SOPHIA</h2>
+          <p class="title">Software para administradores y residentes</p>
+        </div>
+        <p class="details">Centraliza la gestión de unidades, residentes y solicitudes en un panel administrativo. Los residentes pueden consultar y gestionar trámites de su copropiedad por WhatsApp.</p>
+      </section>
+    </main>
+  </div>
+  <footer class="shell">
+    <span>INGENEY · Bogotá, Colombia</span>
+    <a class="contact" href="https://github.com/WeimarMora/Ingeney-Cloud-Website">Código del sitio</a>
+  </footer>
+</body>
+</html>
